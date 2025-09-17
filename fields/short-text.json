@@ -1,0 +1,8 @@
+{
+    "id": "id",
+    "label": "Label",
+    "description": "Description",
+    "type": "short_text",
+    "characterLimit": 100,
+    "placeholderText": "Enter text here..."
+}

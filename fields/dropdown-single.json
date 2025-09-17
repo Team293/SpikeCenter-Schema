@@ -1,0 +1,10 @@
+{
+    "id": "id",
+    "label": "Label",
+    "description": "Description",
+    "type": "dropdown_single",
+    "options": [
+        "Apple",
+        "Banana"
+    ]
+}

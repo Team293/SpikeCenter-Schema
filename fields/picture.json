@@ -1,0 +1,8 @@
+{
+    "id": "id",
+    "label": "Label",
+    "description": "Description",
+    "type": "picture",
+    "min": 1,
+    "max": 10
+}

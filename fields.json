@@ -1,0 +1,121 @@
+[
+  {
+    "id": "id",
+    "label": "Label",
+    "description": "Description",
+    "children": [
+      {
+        "id": "id",
+        "label": "Label",
+        "description": "Description",
+        "type": "single_select",
+        "options": ["Apple", "Banana"]
+      },
+      {
+        "id": "id",
+        "label": "Label",
+        "description": "Description",
+        "type": "short_text",
+        "characterLimit": 100,
+        "placeholderText": "Enter text here..."
+      },
+      {
+        "id": "id",
+        "label": "Label",
+        "description": "Description",
+        "type": "paragraph",
+        "characterLimit": 500,
+        "placeholderText": "Enter text here..."
+      },
+      {
+        "id": "id",
+        "label": "Label",
+        "description": "Description",
+        "type": "number",
+        "startingNumber": 0,
+        "max": 10,
+        "min": 0
+      },
+      {
+        "id": "id",
+        "label": "Label",
+        "description": "Description",
+        "type": "dropdown_single",
+        "options": ["Apple", "Banana"]
+      },
+      {
+        "id": "id",
+        "label": "Label",
+        "description": "Description",
+        "type": "dropdown_multi",
+        "maxSelections": -1,
+        "options": ["Apple", "Banana"]
+      },
+      {
+        "id": "id",
+        "label": "Label",
+        "description": "Description",
+        "type": "checkmark",
+        "default": false
+      },
+      {
+        "id": "id",
+        "label": "Label",
+        "description": "Description",
+        "type": "matrix_number",
+        "rows": [
+          {
+            "id": "id",
+            "label": "Label",
+            "max": -1,
+            "min": 0,
+            "default": 10
+          },
+          {
+            "id": "id",
+            "label": "Label",
+            "max": -1,
+            "min": 0,
+            "default": 10
+          }
+        ]
+      },
+      {
+        "id": "id",
+        "label": "Label",
+        "description": "Description",
+        "type": "picture",
+        "min": 1,
+        "max": 10
+      },
+      {
+        "id": "id",
+        "label": "Label",
+        "description": "Description",
+        "type": "sketch",
+        "backgroundImageUrl": "url"
+      },
+      {
+        "id": "id",
+        "label": "Label",
+        "description": "Description",
+        "type": "stopwatch"
+      },
+      {
+        "id": "id",
+        "label": "Label",
+        "description": "Description",
+        "type": "avg_stopwatch"
+      },
+      {
+        "id": "id",
+        "label": "Label",
+        "description": "Description",
+        "type": "range",
+        "min": 0,
+        "max": 10,
+        "default": 5
+      }
+    ]
+  }
+]

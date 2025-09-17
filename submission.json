@@ -1,0 +1,79 @@
+[
+  {
+    "id": "id",
+    "type": "single_select",
+    "value": "Apple"
+  },
+  {
+    "id": "id",
+    "type": "short_text",
+    "value": "Sample short text"
+  },
+  {
+    "id": "id",
+    "type": "paragraph",
+    "value": "Sample paragraph text that can be longer than short text."
+  },
+  {
+    "id": "id",
+    "type": "number",
+    "value": 5
+  },
+  {
+    "id": "id",
+    "type": "dropdown_single",
+    "value": "Banana"
+  },
+  {
+    "id": "id",
+    "type": "dropdown_multi",
+    "value": ["Apple", "Banana"]
+  },
+  {
+    "id": "id",
+    "type": "checkmark",
+    "value": true
+  },
+  {
+    "id": "id",
+    "type": "matrix_number",
+    "value": [
+      {
+        "id": "id",
+        "value": 3
+      },
+      {
+        "id": "id",
+        "value": 7
+      }
+    ]
+  },
+  {
+    "id": "id",
+    "type": "picture",
+    "value": ["base64"]
+  },
+  {
+    "id": "id",
+    "type": "sketch",
+    "value": "base64"
+  },
+  {
+    "id": "id",
+    "type": "stopwatch",
+    "value": 102.3
+  },
+  {
+    "id": "id",
+    "type": "avg_stopwatch",
+    "value": {
+      "avg": 100.5,
+      "times": [98.7, 102.3, 100.5]
+    }
+  },
+  {
+    "id": "id",
+    "type": "range",
+    "value": 8
+  }
+]

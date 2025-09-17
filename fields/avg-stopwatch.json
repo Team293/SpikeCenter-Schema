@@ -1,0 +1,6 @@
+{
+    "id": "id",
+    "label": "Label",
+    "description": "Description",
+    "type": "avg_stopwatch"
+}

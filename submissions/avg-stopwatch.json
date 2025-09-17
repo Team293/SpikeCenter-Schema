@@ -1,0 +1,8 @@
+{
+  "id": "id",
+  "type": "avg_stopwatch",
+  "value": {
+    "avg": 100.5,
+    "times": [98.7, 102.3, 100.5]
+  }
+}

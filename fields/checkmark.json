@@ -1,0 +1,7 @@
+{
+    "id": "id",
+    "label": "Label",
+    "description": "Description",
+    "type": "checkmark",
+    "default": false
+}

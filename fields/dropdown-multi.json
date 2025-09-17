@@ -1,0 +1,8 @@
+{
+  "id": "id",
+  "label": "Label",
+  "description": "Description",
+  "type": "dropdown_multi",
+  "maxSelections": -1,
+  "options": ["Apple", "Banana"]
+}

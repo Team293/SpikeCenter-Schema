@@ -1,0 +1,5 @@
+{
+  "id": "id",
+  "type": "dropdown_multi",
+  "value": ["Apple", "Banana"]
+}

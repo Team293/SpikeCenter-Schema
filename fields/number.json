@@ -1,0 +1,9 @@
+{
+    "id": "id",
+    "label": "Label",
+    "description": "Description",
+    "type": "number",
+    "startingNumber": 0,
+    "max": 10,
+    "min": 0
+}

@@ -1,0 +1,22 @@
+{
+    "id": "id",
+    "label": "Label",
+    "description": "Description",
+    "type": "matrix_number",
+    "rows": [
+        {
+            "id": "id",
+            "label": "Label",
+            "max": -1,
+            "min": 0,
+            "default": 10
+        },
+        {
+            "id": "id",
+            "label": "Label",
+            "max": -1,
+            "min": 0,
+            "default": 10
+        }
+    ]
+}

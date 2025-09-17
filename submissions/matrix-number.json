@@ -1,0 +1,14 @@
+{
+  "id": "id",
+  "type": "matrix_number",
+  "value": [
+    {
+      "id": "id",
+      "value": 3
+    },
+    {
+      "id": "id",
+      "value": 7
+    }
+  ]
+}
